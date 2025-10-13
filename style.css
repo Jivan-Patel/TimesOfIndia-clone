@@ -1,0 +1,321 @@
+body{
+    margin: 0 15.2vw;
+}
+
+
+/******************************* Add *************************/
+
+.add{
+    width: 11vw;
+    border: 1px solid gray;
+    text-align: center;
+}
+.leftAdd{
+    position: fixed;
+    float: left;
+    left: 3vw;    
+}
+.rightAdd{
+    position: fixed;
+    right: 3vw;
+    float: right;
+}
+
+.add div img{
+    width: 100%;
+}
+.amazon{
+    color: gray;
+}
+
+/******************************* Top Nav *********************/
+
+.top{
+    font-size: small;
+    color: rgb(121, 121, 121);
+    border-bottom: thin solid rgb(188, 187, 187);
+}
+.topAllParts{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.tnpart{
+    display: flex;
+    align-items: center;
+}
+.topNavPart{
+    gap: 0.25rem;
+    display: flex;
+    padding: 0.5rem;
+    border-right: thin solid rgb(188, 187, 187);
+}
+.tnpart2{
+    gap: 0.5rem;
+}
+.flag img {
+    height: 1em;
+}
+
+.ddicon img{
+    height: 1em;
+}
+.locationicon img {
+    height: 1.2em;
+}
+#bn{
+    border: none;
+    padding-top: 2px;
+}
+.topnavbtn{
+    margin: 0.5vh;
+    align-content: center;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+.readEpaper{
+    border: 1px solid #e21b22;
+}
+.readEpaper a{
+    font-size: x-small;
+    color: #e21b22;
+    text-decoration: none;
+}
+.subscribeTo{
+    background-color: #e21b22;
+}
+.subscribeTo a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+ul{
+    list-style-type: none;
+    display: flex;
+    gap: 0.25rem;
+}
+.socialmedia ul li a img{
+    height: 2em;
+}
+.logo img{
+    width: 70vw;
+}
+
+
+.mainHover{
+    position: relative;
+    display: flex;
+    gap: 0.25rem;
+}
+.hoverNav{
+    position: absolute;
+    top: 3.5vh;
+    background-color: white;
+    box-shadow: rgba(17, 17, 26, 0.1) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;
+    border-radius: 3px;
+    align-content: center;
+    text-align: center;
+    gap: 20px;
+    padding: 1vh 0;
+    display: none;
+}
+
+
+.mainHover:hover .hoverNav{
+    display: block;
+    z-index: 1;
+}
+
+
+.countryName{
+    padding-left: .5rem;
+}
+.hoverNav .flag{
+    padding-left: .5rem;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    border-bottom: 1px solid rgb(183, 183, 183);
+    width: 4vw;
+}
+.hoverNav ul li{
+    padding-left: .5rem;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    border-bottom: 1px solid rgb(183, 183, 183);
+}
+.lang{
+    width: 6vw;
+    flex-direction: column;
+}
+/******************************* Nav 2 ************************/
+
+.secNav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(246, 246, 246);
+    border-top: 1px solid rgb(210, 210, 210);
+    border-bottom: 2px solid black;
+    padding: 5px;
+    position: sticky;
+    top: 0;
+}
+
+
+#toiicon{
+    font-family: 'Times New Roman';
+    font-weight: bolder;
+    color: black;
+}
+.toiGames{
+    position: relative;
+}
+.toiGames:after {
+    color: #e21b22;
+    content: "New";
+    font-size: 9px;
+    font-weight: 700;
+    position: absolute;
+    right: 0.5em;
+    bottom: 1.5em;
+}
+.catagoury{
+    display: flex;
+    justify-content: space-between;
+    color: rgb(62, 62, 62);
+    gap: 0.5rem;
+}
+.catagoury li:hover{
+    color: rgb(187, 184, 184);
+}
+
+.icon img{
+    height: 1.3em;
+}
+.allIcon{
+    display: flex;
+    gap: 0.5rem;
+}
+
+.hoverSecNav{
+    position: absolute;
+    width: 98%;
+    z-index: 10;
+    background-color: white;
+    top: 2.5em;
+    left: 1%;
+    background-color: white;
+    box-shadow: rgba(17, 17, 26, 0.1) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;
+    border-radius: 3px;
+    align-content: center;
+    gap: 20px;
+    padding: 1vh 0;
+    display: flex;
+    display: none;
+}
+.hoverSecNav div ul{
+    display: block;
+    padding: 2em;
+}
+.lv:hover .hoverSecNav{
+    display: block;
+    color: black;
+}
+.lv:hover .nav2List{
+    display: flex;
+    border-right: 1px dotted black;
+}
+
+
+/******************************* Nav 3 ************************/
+
+.cat2 li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.thirdNav{
+    border-bottom: 1px solid rgb(210, 210, 210);
+}
+#redColor{
+    color: #e21b22;
+}
+.cat2{
+    font-size: smaller;
+    padding: 0.3rem 0;
+}
+.pog{
+    height: 1.5rem;
+}
+
+
+/******************************* main ************************/
+
+main{
+    display: flex;
+    justify-content: space-between;
+}
+main>*{
+    padding: 3vh 0;
+    line-height: 1.5rem;
+}
+section > *{
+    margin-bottom: 2vh;
+}
+
+.left{
+    width: 15vw;
+}
+.center{
+    width: 30vw;
+}
+.right{
+    width: 20vw;
+}
+main img{
+    width: 100%;
+    border-radius: 10px;
+}
+#main div section {
+    border-bottom: 1px solid #ececec;
+    margin-top: 1em;
+}
+h3{
+    font-weight: 500;
+}
+
+.desc{
+    font-size: small;
+    color: gray;
+}
+
+.floatImg{
+    float: right;
+}
+.floatImg img{
+    width: 10vw;
+}
+
+.featureVideo{
+    display: flex;
+    align-items: center;
+}
+
+.add2{
+    padding: 1rem 0;
+}
+
+.vdo{
+    width: 20vw;
+}
+
+.videoHead{
+    font-weight: bolder;
+}
